@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ULD — 素材配布サイト</title>
+  <meta name="description" content="誰でも使える素材を公開する配布サイト" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="ULD ホーム">
+      <span class="brand-mark">U</span>
+      <span>ULD</span>
+    </a>
+    <nav aria-label="メインナビゲーション">
+      <a class="nav-link active" href="#assets">素材一覧</a>
+      <a class="nav-link" href="#about">このサイトについて</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">FREE ASSET LIBRARY</p>
+      <h1>使える素材を、<br />もっと身近に。</h1>
+      <p class="hero-copy">デザインや制作に使える素材を、誰でも無料でダウンロード。</p>
+    </section>
+
+    <section class="controls" aria-label="素材検索と絞り込み">
+      <label class="search">
+        <span class="sr-only">素材を検索</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m2.35-5.15a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z" /></svg>
+        <input id="searchInput" type="search" placeholder="素材を検索" autocomplete="off" />
+      </label>
+      <div class="filter-row" id="filterRow">
+        <button class="filter active" type="button" data-category="すべて">すべて</button>
+        <button class="filter" type="button" data-category="画像">画像</button>
+        <button class="filter" type="button" data-category="フォント">フォント</button>
+        <button class="filter" type="button" data-category="アイコン">アイコン</button>
+        <button class="filter" type="button" data-category="その他">その他</button>
+      </div>
+    </section>
+
+    <section class="asset-section" id="assets">
+      <div class="section-heading">
+        <h2>新着素材</h2>
+        <span id="assetCount"></span>
+      </div>
+      <div class="asset-grid" id="assetGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>該当する素材がありません。</p>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <p class="eyebrow">ABOUT</p>
+        <h2>無料で、すぐ使える。</h2>
+      </div>
+      <p>個人利用・商用利用を想定した素材配布サイトです。保存や配信には Supabase を使用し、公開されている素材はログイン不要でダウンロードできます。</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">U</span><span>ULD</span></a>
+    <p>© 2026 ULD</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
