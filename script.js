@@ -3,8 +3,8 @@
 // 2. 以下のURLと公開キーを設定
 // 3. assets テーブルに id, name, category, size, image_url, file_url を登録
 
-const SUPABASE_URL = "";
-const SUPABASE_ANON_KEY = "";
+const SUPABASE_URL = "https://fcqebihkontpqmdfpitq.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_aqIPcgGslDBUmxHa4dwvDA_FfK7OWCP";
 const ASSETS_TABLE = "assets";
 
 // Supabase 未設定時のデモ表示
